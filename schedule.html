@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Schedule - Web Development</title>
+    <link rel="icon" type="image/x-icon" href="./elte.jpeg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body> 
+    <a href="#main-content" class="skip-link">Skip to main content</a>   
+    <header>
+        <div class="header-container">
+            <a href="./index.html" class="logo-link"><div class="logo">ELTE <span>IK</span></div></a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">About</a></li>
+                    <li><a href="schedule.html" class="active">Schedule</a></li>
+                    <li><a href="instructors.html">Instructors</a></li>
+                </ul>
+            </nav>
+            <button id="contrast-toggle" class="access-btn">Contrast Mode</button>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <h2>Course Schedule | Weekly Class Timetable</h2>
+
+        <section aria-labelledby="timetable-heading">
+            <h2 id="timetable-heading" class="visually-hidden">Timetable Details</h2>
+            
+            <details open>
+                <summary class="schedule-summary">&nbsp;Click to view Class Times & Locations</summary>
+                <table class="schedule-table">
+                    <caption class="schedule-caption">Spring Semester 2026 Class Schedule</caption>
+                    <thead>
+                        <tr>
+                            <th>Group</th>
+                            <th>Instructor</th>
+                            <th>Time</th>
+                            <th>Location</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Lecture</td>
+                            <td>Andor Abonyi-Tóth</td>
+                            <td>Wed 9:00-10:00</td>
+                            <td>South B. 0-821</td>
+                        </tr>
+                        <tr>
+                            <td>Practice 1</td>
+                            <td>Andor Abonyi-Tóth</td>
+                            <td>Wed 14:00-16:00</td>
+                            <td>South B. 2-107</td>
+                        </tr>
+                        <tr>
+                            <td>Practice 4</td>
+                            <td>Bence Gaál</td>
+                            <td>Tue 8:00-10:00</td>
+                            <td>South B. 00-410</td>
+                        </tr>
+                         <tr>
+                            <td>Practice 8</td>
+                            <td>Dorottya Vincze</td>
+                            <td>Tue 8:00-10:00</td>
+                            <td>South B. 00-412</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </details>
+        </section>
+
+        <section class="card lab-schedule-card">
+            <div>
+                <h2>Lab Schedule (Tentative)</h2>
+                <p>Below is the planned progression for the semester:</p>
+                <ul>
+                    <li><strong>Week 1:</strong> Syllabus presentation, class discussion</li>
+                    <li><strong>Week 2:</strong> Wireframing</li>
+                    <li><strong>Week 3-5:</strong> HTML5 Basics</li>
+                    <li><strong>Week 6-7:</strong> Responsive Webpages (Bootstrap)</li>
+                    <li><strong>Week 8:</strong> Spring Break</li>
+                    <li><strong>Week 9-10:</strong> Consultation & Developing own website</li>
+                    <li><strong>Week 11:</strong> Mandatory Consultation</li>
+                    <li><strong>Week 13:</strong> Final submission</li>
+                </ul>
+            </div>
+            <img src="./desktop-computer-svgrepo-com.svg" alt="Illustration of a desktop computer" class="computer-icon">
+        </section>
+
+        <section class="video-section">
+            <h2>Video of my choice for the requirement</h2>
+            <figure>
+                <video controls class="course-video" poster="./lacasa.jpg">
+                    <source src="bella_ciao.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <figcaption class="video-caption">La Casa de Papel | Netflix</figcaption>
+            </figure>
+            <details>
+                <summary>Read Transcript</summary>
+                <p>The most emotional goodbye.
+                    Miguel Herrán (Rio), Itziar Ituño (Lisbon), Rodrigo de la Serna (Palermo), Ahikar Azcona (Matías), Hovik Keuchkerian (Bogotá), and Belén Cuesta (Manila) come together to sing the anthem that defined a generation — one last time.
+                    A song of resistance.
+                    A song of unity.
+                    A song of revolution.
+                    🎶 Bella Ciao has never sounded so powerful. Never so final.
+                    #MoneyHeist #BellaCiao #TheGang #Netflix.
+                </p>
+            </details>
+        </section>
+    </main>
+
+    <img src="./Wireframe.svg" class="background-tech background-tech-schedule" alt="Background decoration">
+
+    <footer>
+        <p>&copy; 2026 Eötvös Loránd University. Faculty of Informatics.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

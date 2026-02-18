@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Web Development</title>
+    <link rel="icon" type="image/x-icon" href="./elte.jpeg">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body> 
+    <a href="#main-content" class="skip-link">Skip to main content</a>   
+    <header>
+        <div class="header-container">
+            <a href="./index.html" class="logo-link"><div class="logo">ELTE <span>IK</span></div></a>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">About</a></li>
+                    <li><a href="schedule.html">Schedule</a></li>
+                    <li><a href="instructors.html">Instructors</a></li>
+                </ul>
+            </nav>
+            <button id="contrast-toggle" class="access-btn">Contrast Mode</button>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section class="hero-section" id="hero-section">
+            <div class="hero-text">
+                <h1>Web Development</h1>
+                <p>Faculty of Informatics, ELTE University</p>
+            </div>
+
+            <div class="hero-images">
+                <img src="./css-3.png" alt="css logo" class="hero-icon">
+                <img src="./html-5.png" alt="html logo" class="hero-icon hero-icon-html">
+                <img src="./javascript.png" alt="javascript logo" class="hero-icon hero-icon-js">
+            </div>
+        </section>
+
+        <section class="grid-container" aria-labelledby="overview-heading">
+            <h2 id="overview-heading" class="visually-hidden">Course Overview</h2>
+            
+            <article class="card">
+                <h2>Prerequisites</h2>
+                <p>You do not have to have any prerequisite knowledge of HTML or CSS. We start from the foundations.</p>
+            </article>
+            <article class="card">
+                <h2>Course Purpose</h2>
+                <p>Gain foundational knowledge of website creation and apply it to the planning, design, and development of your own website.</p>
+            </article>
+            <article class="card">
+                <h2>Goals & Objectives</h2>
+                <ul class="goals-list">
+                    <li>Understand web design theories and terminology.</li>
+                    <li>Read and write HTML and CSS code.</li>
+                    <li>Utilize WCAG 2.0 for accessibility.</li>
+                    <li>Create a fully functioning website.</li>
+                </ul>
+            </article>
+        </section>
+
+        <img src="./Wireframe.svg" class="background-tech" alt="Wireframe Background Decoration">
+
+        <section style="margin-top: 4rem;">
+            <h2 class="section-title">Course Content & Materials</h2>
+            
+            <div class="grid-container">
+                
+                <article class="card">
+                    <h3>📄 Syllabus & Introduction</h3>
+                    
+                    <ul class="card-list">
+                        <li><strong>Term (2025/2026/2)</strong></li>
+                        <li><a href="./webdev_success_criteria_v2025262_v1.xlsx" download="excel_file">⬇️ Excel file for self-audit</a></li>
+                    </ul>
+                    
+                    <hr class="card-hr">
+                    
+                    <ul class="card-list">
+                        <li>🎞️ Video Tutorials: History, URLs, Browsers</li>
+                    </ul>
+                </article>
+
+                <article class="card">
+                    <h3>🎯 Graded Tasks</h3>
+                    <ul class="card-list">
+                        <li>
+                            <strong>Task 1: Content & Wireframe</strong><br>
+                            <span class="task-date">📅 Mar 13 | 30 pts total</span><br>
+                            📄 1/a Content (15 pts)<br>
+                            🔳 1/b Wireframe (15 pts)
+                        </li>
+                        <li>
+                            <strong>Task 2: Consultation</strong><br>
+                            <span class="task-date">📅 Apr 20 | 20 pts</span><br>
+                            🧑‍🤝‍🧑 Mandatory session
+                        </li>
+                        <li>
+                            <strong>Task 3: Final Project</strong><br>
+                            <span class="task-date">📅 May 8 | 120 pts total</span><br>
+                            🌍 2/a Static Website (100 pts)<br>
+                            🤳 2/b Self Assessment (20 pts)
+                        </li>
+                    </ul>
+                </article>
+
+                <article class="card">
+                    <h3>👨🏽‍🏫 Lectures</h3>
+                    <ul class="card-list">
+                        <li>
+                            <strong>L1-3: UX for the Web</strong><br>
+                            💻 Tutorial & Slides<br>
+                            🏅 Quiz: Mar 6 (10 pts)
+                        </li>
+                        <li>
+                            <strong>L4-6: Intro to CSS3</strong><br>
+                            🧰 CSS Diner & Cheat Sheets<br>
+                            🏅 Quiz: Mar 27 (10 pts)
+                        </li>
+                        <li>
+                            <strong>L7-9: Web Accessibility</strong><br>
+                            💻 Universal Design Tutorial<br>
+                            🏅 Quiz: Apr 17 (10 pts)
+                        </li>
+                    </ul>
+                </article>
+
+                <article class="card full-width-card">
+                    <h3>📊 Grading System</h3>
+                    <p class="grading-intro">Students are evaluated on the basis of their timely and effective completion of homework assignments.</p>
+                    
+                    <div class="table-wrapper">
+                        <table class="grading-table">
+                            <thead>
+                                <tr class="grading-header">
+                                    <th>Task</th>
+                                    <th>Type</th>
+                                    <th class="center">Max Points</th>
+                                    <th class="center">Min Required</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="grading-cell">Webpage content & wireframe</td>
+                                    <td class="grading-cell">Compulsory</td>
+                                    <td class="grading-cell center">30</td>
+                                    <td class="grading-cell center">15</td>
+                                </tr>
+                                <tr>
+                                    <td class="grading-cell">Self developed homepage</td>
+                                    <td class="grading-cell">Compulsory</td>
+                                    <td class="grading-cell center">100</td>
+                                    <td class="grading-cell center">50</td>
+                                </tr>
+                                <tr>
+                                    <td class="grading-cell">Self check (Audit)</td>
+                                    <td class="grading-cell">Compulsory</td>
+                                    <td class="grading-cell center">20</td>
+                                    <td class="grading-cell center">10</td>
+                                </tr>
+                                <tr>
+                                    <td class="grading-cell">Mandatory consultation</td>
+                                    <td class="grading-cell">Compulsory</td>
+                                    <td class="grading-cell center">20</td>
+                                    <td class="grading-cell center">10</td>
+                                </tr>
+                                <tr>
+                                    <td class="grading-cell">Quizzes</td>
+                                    <td class="grading-cell">Compulsory</td>
+                                    <td class="grading-cell center">30</td>
+                                    <td class="grading-cell center">15</td>
+                                </tr>
+                                <tr class="row-facultative">
+                                    <td class="grading-cell">Facultative task</td>
+                                    <td class="grading-cell">Optional</td>
+                                    <td class="grading-cell center">25</td>
+                                    <td class="grading-cell center">-</td>
+                                </tr>
+                                <tr class="row-total">
+                                    <td>Total (Compulsory)</td>
+                                    <td></td>
+                                    <td class="center">200</td>
+                                    <td class="center">100</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="grading-layout">
+                        <div class="grading-scale-card">
+                            <h4 class="excellent">Grading Scale</h4>
+                            <table class="scale-table">
+                                <tr class="scale-row"><td class="scale-cell">Insufficient (1)</td><td class="scale-cell right">0 - 99</td></tr>
+                                <tr class="scale-row"><td class="scale-cell">Sufficient (2)</td><td class="scale-cell right">100 - 124</td></tr>
+                                <tr class="scale-row"><td class="scale-cell">Satisfactory (3)</td><td class="scale-cell right">125 - 149</td></tr>
+                                <tr class="scale-row"><td class="scale-cell">Good (4)</td><td class="scale-cell right">150 - 174</td></tr>
+                                <tr><td class="scale-cell excellent">Excellent (5)</td><td class="scale-cell right" style="font-weight: bold;">175 - 200</td></tr>
+                            </table>
+                        </div>
+
+                        <div class="card tools-card">
+                            <h3>🧰 Tools & Software</h3>
+                            <div style="display: flex; flex-wrap: wrap; gap: 20px;">
+                                <div style="flex: 1; min-width: 250px;">
+                                    <strong>Software:</strong>
+                                    <ul class="card-list" style="margin-top: 5px;">
+                                        <li>⬇️ <a href="https://code.visualstudio.com/download" target="_blank">Visual Studio Code</a></li>
+                                    </ul>
+                                </div>
+                                <div style="flex: 1; min-width: 250px;">
+                                    <strong>Validators:</strong>
+                                    <ul class="card-list" style="margin-top: 5px;">
+                                        <li>✅ <a href="https://validator.w3.org/" target="_blank">W3C Markup Validation</a></li>
+                                        <li>✅ <a href="https://jigsaw.w3.org/css-validator/" target="_blank">W3C CSS Validation</a></li>
+                                    </ul>
+                                </div>
+                                <div style="flex: 1; min-width: 250px;">
+                                    <strong>Design:</strong>
+                                    <ul class="card-list" style="margin-top: 5px;">
+                                        <li>🎨 <a href="https://paletton.com/#uid=1000u0kllllaFw0g0qFqFg0w0aF" target="_blank">Paletton Color Designer</a></li>
+                                        <li>🖼️ <a href="https://pixabay.com/" target="_blank">Pixabay Free Images</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <div class="form-container">
+            <div class="form-hero-container">
+                <h2 class="form-hero-title">Got a question?</h2>
+                <img src="./boy.png" alt="Illustration of a student asking a question" class="form-boy">
+            </div>
+
+            <section class="form-section">
+                <h2>Contact Us</h2>
+                <form action="mailto:abonyita@inf.elte.hu" method="post" enctype="text/plain">
+                    <div class="form-group">
+                        <label for="student-name">Name</label>
+                        <input type="text" id="student-name" name="name" placeholder="John Doe" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="john@student.elte.hu" required>
+                    </div>
+
+                    <fieldset class="form-group">
+                        <legend>Message Type</legend>
+                        <div>
+                            <input type="radio" id="type-q" name="msg_type" value="question" checked>
+                            <label for="type-q" style="display:inline; margin-right: 15px;">Question</label>
+                        </div>
+                        <div>
+                            <input type="radio" id="type-admin" name="msg_type" value="admin">
+                            <label for="type-admin" style="display:inline;">Administration</label>
+                        </div>
+                    </fieldset>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="How can we help you?"></textarea>
+                    </div>
+
+                    <div class="form-group" style="display: flex; align-items: center; gap: 10px;">
+                        <input type="checkbox" id="copy" name="send_copy" style="width: auto;">
+                        <label for="copy" style="margin: 0; cursor: pointer;">Send me a copy</label>
+                    </div>
+
+                    <button type="submit">Send Message</button>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <button id="criteria-toggle" class="criteria-btn">
+        <span> Success Criteria</span>
+    </button>
+
+    <aside id="criteria-sidebar" class="criteria-sidebar">
+        <div class="sidebar-header">
+            <h2>Final Project Requirements</h2>
+            <button id="close-sidebar">&times;</button>
+        </div>
+        <div class="sidebar-content">
+            <h3>Structure & Layout</h3>
+            <ul>
+                <li>3+ Static HTML pages (index.html included).</li>
+                <li>Relative linking (no absolute paths).</li>
+                <li>Background image used on at least one page.</li>
+                <li>5+ images total (2 must be thumbnails linking to large versions).</li>
+                <li>Responsive: Mobile (1 col) → Desktop (2+ cols).</li>
+            </ul>
+
+            <h3>HTML5 Semantics</h3>
+            <ul>
+                <li>Semantic tags used: header, nav, section, article, footer, figure, video.</li>
+                <li>Pages have unique & descriptive titles.</li>
+                <li>Language attribute set (lang="en").</li>
+                <li>Character encoding declared (UTF-8).</li>
+            </ul>
+
+            <h3>Components</h3>
+            <ul>
+                <li><strong>Data Table:</strong> 2x3 size, headers (th), caption, inside &lt;details&gt;.</li>
+                <li><strong>Form:</strong> Text, textarea, radio, checkbox, submit.</li>
+                <li><strong>Video:</strong> With transcript/text description.</li>
+                <li><strong>JavaScript:</strong> Improves UX.</li>
+            </ul>
+
+            <h3>Design & Accessibility (WCAG)</h3>
+            <ul>
+                <li>External CSS only (no inline styles).</li>
+                <li>Contrast ratio meets WCAG 2.0.</li>
+                <li>Focus states visible (underlined links).</li>
+                <li>Skip-to-content link provided.</li>
+                <li>Print stylesheet included (hides menu/video).</li>
+            </ul>
+        </div>
+    </aside>
+
+    <button id="back-to-top" title="Go to top">⬆</button>
+
+    <footer>
+        <p>&copy; 2026 Eötvös Loránd University. Faculty of Informatics.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
